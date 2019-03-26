@@ -1,4 +1,5 @@
 Assume you have added lib dependency.
+
 Step 1. Edit activity layout xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
